@@ -14,6 +14,7 @@ Updated: 22/12/2025
 
 /**
  * Shows how to use this program.
+ * @param program_name the name of the executable
  */
 void print_usage(const std::string& program_name)
 {
@@ -23,6 +24,7 @@ void print_usage(const std::string& program_name)
 
 /**
  * Sets up all the riders in the system.
+ * @param processor the order processor to add riders to
  */
 void setup_riders(Order_Processor& processor)
 {
@@ -38,6 +40,9 @@ void setup_riders(Order_Processor& processor)
 
 /**
  * Main entry point, processes the input file.
+ * @param argc number of command line arguments
+ * @param argv array of argument strings
+ * @return 0 on success, 1 on error
  */
 int main(int argc, char* argv[])
 {

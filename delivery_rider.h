@@ -27,6 +27,9 @@ public:
      */
     Delivery_Rider(const std::string& name, double speed);
 
+    /**
+     * Destructor.
+     */
     virtual ~Delivery_Rider();
 
     /**

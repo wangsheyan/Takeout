@@ -1,7 +1,7 @@
 # Makefile for Deliver Eats project
 # Author: gaodongqi
 # Created: 18/12/2025
-# Updated: 18/12/2025
+# Updated: 21/12/2025
 
 # Compiler settings
 CXX = g++
@@ -11,13 +11,14 @@ CXXFLAGS = -Wall -Wextra -std=c++11 -g
 TARGET = deliver_eats
 TEST_TARGET = test_runner
 
-# Source files (will be added as we create them)
+# Source files
 SRCS = main.cpp \
        delivery_rider.cpp \
        moped_rider.cpp \
        bicycle_rider.cpp \
        order.cpp \
-       order_processor.cpp
+       order_processor.cpp \
+       file_parser.cpp
 
 # Test source files
 TEST_SRCS = test_main.cpp \
@@ -27,7 +28,8 @@ TEST_SRCS = test_main.cpp \
             moped_rider.cpp \
             bicycle_rider.cpp \
             order.cpp \
-            order_processor.cpp
+            order_processor.cpp \
+            file_parser.cpp
 
 # Object files
 OBJS = $(SRCS:.cpp=.o)
@@ -57,7 +59,7 @@ $(TEST_TARGET): $(TEST_OBJS)
 # Clean all compiled files
 .PHONY: clean
 clean:
-	rm -f $(TARGET) $(TEST_TARGET) *.o
+	rm -f $(TARGET) $(TEST_TARGET) *.o *.dat
 
 # Generate documentation
 .PHONY: docs
